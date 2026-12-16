@@ -46,6 +46,15 @@ java Main
 ### 3. 使用 IDE 執行（IntelliJ IDEA / Eclipse）
 1. 建立一個新的 Java 專案，將三個 `.java` 檔案放入 `src` 資料夾中。
 2. 開啟 `Main.java`，點擊 `main` 方法旁的綠色執行按鈕（Run）即可在 Console 開始操作。
+<img width="442" height="623" alt="image" src="https://github.com/user-attachments/assets/5d3c2126-ccf7-4125-aaaa-35e860b1805f" />
+<img width="580" height="269" alt="image" src="https://github.com/user-attachments/assets/42deaa2b-a650-49b6-88e3-8efc030b95d8" />
+<img width="464" height="374" alt="image" src="https://github.com/user-attachments/assets/5b23a136-f9a5-423d-b237-025050f6fe7f" />
+<img width="600" height="658" alt="image" src="https://github.com/user-attachments/assets/cc5e8411-c25d-42f7-b1e0-8508af052bf3" />
+
+
+
+
+
 ## 五、 測試案例與驗證（Demo 用）
 
 | 測試類型 | 測試情境與輸入步驟 | 預期系統輸出結果 | 驗證狀態 |
