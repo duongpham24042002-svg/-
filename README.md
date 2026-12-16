@@ -43,7 +43,12 @@
 - 條件判斷（if、switch）與迴圈（while、for）
 - 方法拆分
 - try-catch 處理 NumberFormatException
+- <img width="418" height="296" alt="image" src="https://github.com/user-attachments/assets/5c50341e-9298-44c0-8956-9a9c0d1afbdf" />
 - <img width="697" height="718" alt="image" src="https://github.com/user-attachments/assets/949be3d8-b790-42bd-9d05-d9cbdd8fdf8b" />
+<img width="642" height="557" alt="image" src="https://github.com/user-attachments/assets/aa83e03a-0814-4a20-9bd2-040ccf7e798f" />
+
+
+
 
 
 ## 5. 參考來源與 AI 協作說明
